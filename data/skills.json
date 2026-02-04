@@ -1,0 +1,29 @@
+{
+    "flashCut": {
+        "name": "Corte Relâmpago",
+        "description": "Um ataque rápido que atinge o inimigo com a velocidade de um relâmpago, causando dano cortante.",
+        "type": "active",
+        "mana_cost": 5,
+        "damage": "dex",
+        "effect": [],
+        "cooldown": 3
+    },
+    "qiStrike": {
+        "name": "Golpe de Qi",
+        "description": "Canaliza a energia interna para desferir um golpe poderoso que pode romper defesas inimigas.",
+        "type": "active",
+        "mana_cost": 8,
+        "damage": "wis",
+        "effect": ["ignorePhysRes"],
+        "cooldown": 5
+    },
+    "versatility": {
+        "name": "Versatilidade",
+        "description": "+1 ponto extra para distribuir em qualquer atributo.",
+        "type": "passive",
+        "mana_cost": 0,
+        "damage": 0,
+        "effect": ["extraAttributePoint"],
+        "cooldown": 0
+    }
+}

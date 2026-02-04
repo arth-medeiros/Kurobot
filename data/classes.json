@@ -1,0 +1,18 @@
+{
+    "swordsman": {
+        "name": "Espadachim",
+        "description": "Um mestre das lâminas que dança entre os ventos. Seus golpes rápidos como relâmpagos, cortam até mesmo o destino.",
+        "primary_stat": "dex",
+        "secondary_stat": "wis",
+        "starting_skills": ["flashCut", "qiStrike"],
+        "level_3_skills": ["placeHolder1"],
+        "level_5_skills": ["placeeHolder2"],
+        "level_7_skills": ["placecHolder3"],
+        "level_10_skills": ["placeHolder4"],
+        "starting_equipment": ["ironSword", "reinforcedPaofu"],
+        "stat_bonus_per_level": {
+            "hp": "1d8",
+            "mp": "1d6"
+        }
+    }
+}

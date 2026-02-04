@@ -1,0 +1,8 @@
+{
+    "ironSword": {
+        "name": "Espada de Ferro",
+        "description": "Uma espada simples feita de ferro forjado.",
+        "weapon_skills": [],
+        "damage": "1d6"
+    }
+}

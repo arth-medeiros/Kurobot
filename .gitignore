@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.env
+.DS_Store
+eslint.config.js
+config.json
+git-filter-repo.py

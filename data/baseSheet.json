@@ -1,0 +1,24 @@
+{
+    "character": {
+        "name": "",
+        "age": 0,
+        "gender": "",
+        "orientation": "",
+        "alignment": "",
+        "class": "",
+        "level": 1,
+        "exp": 0,
+        "stats": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+        },
+        "skills": [],
+        "equipment": [],
+        "avatar": "",
+        "description": ""
+    }
+}
